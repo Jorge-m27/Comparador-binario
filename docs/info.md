@@ -9,12 +9,25 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+This project implements a 2-bit binary comparator.
+
+It compares two 2-bit binary numbers, A and B.
+
+The circuit has three outputs:
+- S: Active when A is greater than B.
+- Cout: Active when A is equal to B.
+- Y0: Active when A is less than B.
 
 ## How to test
 
-Explain how to use your project
+Apply binary values to the inputs:
 
-## External hardware
+- A uses ui_in[3:2].
+- B uses ui_in[1:0].
+Observe the outputs:
 
-List external hardware used in your project (e.g. PMOD, LED display, etc), if any
+- uo_out[0]: A > B
+- uo_out[1]: A = B
+- uo_out[2]: A < B
+
+Only one output should be active at a time.
